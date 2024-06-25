@@ -6,19 +6,19 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/05/30 15:10:52 by misere            #+#    #+#             */
-/*   Updated: 2024/05/30 16:46:26 by misere           ###   ########.fr       */
+/*   Updated: 2024/06/25 15:22:26 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	ft_lstiter(t_list *lst, void (*f)(void *))
+void	ft_lstiter(t_collec *lst, void (*f)(int x, int y))
 {
 	if (!lst)
 		return ;
 	while (lst)
 	{
-		f(lst->content);
+		f(lst->xc, lst->yc);
 		lst = lst->next;
 	}
 }

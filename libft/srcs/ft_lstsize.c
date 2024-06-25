@@ -6,13 +6,13 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/05/30 13:39:13 by misere            #+#    #+#             */
-/*   Updated: 2024/05/30 16:46:39 by misere           ###   ########.fr       */
+/*   Updated: 2024/06/25 15:03:21 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_lstsize(t_list *lst)
+int	ft_lstsize(t_collec *lst)
 {
 	int	i;
 
