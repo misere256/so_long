@@ -6,13 +6,13 @@
 #    By: misere                                     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2024/06/13 11:16:00 by misere            #+#    #+#              #
-#    Updated: 2024/06/27 14:42:24 by misere           ###   ########.fr        #
+#    Updated: 2024/06/27 16:35:11 by misere           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 MAKEFLAGS 		+=	--no-print-directory
 
-NAME			=	solong.out
+NAME			=	so_long
 
 LIBFT			=	libft
 LIBMLX			=	libmlx

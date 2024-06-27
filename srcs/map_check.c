@@ -6,11 +6,11 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/06/26 10:50:51 by misere            #+#    #+#             */
-/*   Updated: 2024/06/27 12:30:01 by misere           ###   ########.fr       */
+/*   Updated: 2024/06/27 16:36:09 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../incs/solong.h"
+#include "../incs/so_long.h"
 
 int	processmap(int fd, char ***map, t_data **gamedata)
 {
