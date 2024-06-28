@@ -6,7 +6,7 @@
 #    By: misere                                     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2024/06/13 11:16:00 by misere            #+#    #+#              #
-#    Updated: 2024/06/27 16:35:11 by misere           ###   ########.fr        #
+#    Updated: 2024/06/28 16:30:55 by misere           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -24,10 +24,11 @@ LIBMLX_DIR		=	minilibx-linux
 SRCS_DIR		=	srcs/
 INCS_DIR		=	incs
 
-SRCS_FILES		=	main.c		\
-					map_check.c	\
-					map_valid.c	\
-					map_data.c
+SRCS_FILES		=	main.c			\
+					map_check.c		\
+					map_valid.c		\
+					map_data.c		\
+					handle_inputs.c
 
 SRCS			=	$(addprefix $(SRCS_DIR), $(SRCS_FILES))
 
