@@ -6,7 +6,7 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/05/20 13:37:52 by misere            #+#    #+#             */
-/*   Updated: 2024/07/01 14:42:39 by misere           ###   ########.fr       */
+/*   Updated: 2024/07/02 12:13:11 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@
 # include <stdarg.h>
 # include <stdint.h>
 
-# ifndef GBL_BUFFER_SIZE
+# ifndef GNL_BUFFER_SIZE
 #  define GNL_BUFFER_SIZE 1
 # endif
 
