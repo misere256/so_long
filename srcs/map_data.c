@@ -6,7 +6,7 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/06/26 10:55:31 by misere            #+#    #+#             */
-/*   Updated: 2024/07/01 15:39:18 by misere           ###   ########.fr       */
+/*   Updated: 2024/07/02 14:18:11 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,22 +64,29 @@ int	getlinedata(t_data *gdata, int y)
 	return (0);
 }
 
-int	getmapdata(t_data *gdata)
+void	initdata(t_data *gdata)
 {
-	int			y;
-
-	y = 0;
 	gdata->cp = 0;
 	gdata->ce = 0;
 	gdata->cm = 0;
 	gdata->hw = 0;
 	gdata->ww = 0;
+	gdata->lx = 0;
+	gdata->ly = 0;
 	gdata->ise = 0;
 	gdata->hi = 64;
 	gdata->wi = 64;
 	gdata->lcol = NULL;
 	gdata->limg = NULL;
 	gdata->ltex = NULL;
+}
+
+int	getmapdata(t_data *gdata)
+{
+	int			y;
+
+	y = 0;
+	initdata(gdata);
 	while (gdata->map[y])
 	{
 		if (!(y == 0 || !gdata->map[y + 1]))

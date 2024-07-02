@@ -6,7 +6,7 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/05/20 13:37:52 by misere            #+#    #+#             */
-/*   Updated: 2024/07/02 12:13:11 by misere           ###   ########.fr       */
+/*   Updated: 2024/07/02 14:16:23 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,14 +33,16 @@ typedef struct s_collec
 typedef struct s_img
 {
 	void			*img;
-	int				ximg;
-	int				yimg;
+	int				xi;
+	int				yi;
+	int				xm;
+	int				ym;
 	struct s_img	*next;
 }					t_img;
 
 t_collec	*ft_colnew(int x, int y);
 
-t_img		*ft_imgnew(int x, int y);
+t_img		*ft_imgnew(int xi, int yi, int xm, int ym);
 
 t_collec	*ft_collast(t_collec *lst);
 
