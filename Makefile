@@ -6,7 +6,7 @@
 #    By: misere                                     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2024/06/13 11:16:00 by misere            #+#    #+#              #
-#    Updated: 2024/07/02 16:00:30 by misere           ###   ########.fr        #
+#    Updated: 2024/07/03 11:48:47 by misere           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -32,8 +32,8 @@ SRCS_FILES		=	main.c			\
 					mlx_imgs.c		\
 					mlx_win.c		\
 					mlx_free.c		\
-					map_imgs.c
-					
+					map_imgs.c		\
+					handle_dirs.c
 
 SRCS			=	$(addprefix $(SRCS_DIR), $(SRCS_FILES))
 
