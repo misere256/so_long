@@ -6,7 +6,7 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/06/26 13:17:29 by misere            #+#    #+#             */
-/*   Updated: 2024/07/03 11:37:26 by misere           ###   ########.fr       */
+/*   Updated: 2024/07/03 11:55:41 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -90,12 +90,12 @@ int	ismapvalid(t_data *gdata)
 
 	tmpgdata = clonestruct(gdata);
 	if (!tmpgdata)
-		return (ft_putstr_fd("Error\nmap cloning map", 2), 1);
+		return (ft_putstr_fd("Error\nmap cloning map\n", 2), 1);
 	if (testmap(tmpgdata, gdata->xp, gdata->yp))
 	{
 		ft_freemap(tmpgdata->map);
 		free(tmpgdata);
-		return (ft_putstr_fd("Error\nmap cant be finished", 2), 1);
+		return (ft_putstr_fd("Error\nmap cant be finished\n", 2), 1);
 	}
 	ft_freemap(tmpgdata->map);
 	free(tmpgdata);
