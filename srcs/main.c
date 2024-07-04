@@ -6,7 +6,7 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/06/24 15:15:25 by misere            #+#    #+#             */
-/*   Updated: 2024/07/03 16:34:44 by misere           ###   ########.fr       */
+/*   Updated: 2024/07/04 14:17:34 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,6 @@ void	initdata(t_data *gdata)
 	gdata->lcol = NULL;
 	gdata->limg = NULL;
 	gdata->ltex = NULL;
-	gdata->lenm = NULL;
 	gdata->mlx = NULL;
 	gdata->win = NULL;
 	gdata->map = NULL;
@@ -44,8 +43,6 @@ void	ft_freemain(t_data *gdata)
 			ft_colclear(&(gdata->lcol));
 		if (gdata->limg)
 			ft_imgclear(&(gdata->limg));
-		if (gdata->lenm)
-			ft_imgclear(&(gdata->lenm));
 		if (gdata->ltex)
 			ft_freetexs1(gdata);
 		if (gdata->mlx && gdata->win)
@@ -79,11 +76,6 @@ int	checkfilename(char *str, char *tofind)
 		i++;
 	}
 	return (1);
-}
-
-int	rangerand(int min, int max)
-{
-	return ((rand() % (max - min + 1)) + min);
 }
 
 int	main(int argc, char **argv)

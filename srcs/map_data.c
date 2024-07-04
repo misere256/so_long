@@ -6,7 +6,7 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/06/26 10:55:31 by misere            #+#    #+#             */
-/*   Updated: 2024/07/03 16:41:45 by misere           ###   ########.fr       */
+/*   Updated: 2024/07/04 14:19:42 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,18 +41,6 @@ void	adddata(char c, t_data *gdata, int x, int y)
 		gdata->ye = y;
 		gdata->ce += 1;
 	}
-}
-
-int	addennemies(t_data *gdata, t_img *tmpimg, int x, int y)
-{
-	t_img		*tmpenm;
-
-	tmpenm = ft_imgnew((64 * x), (64 * y), x, y);
-	if (!tmpenm)
-		return (1);
-	tmpenm->img = tmpimg->img;
-	ft_imgadd_back(&(gdata->lenm), tmpenm);
-	return (0);
 }
 
 int	getlinedata(t_data *gdata, char **tmpmap, int y)

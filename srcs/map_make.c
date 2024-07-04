@@ -6,7 +6,7 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/06/26 10:50:51 by misere            #+#    #+#             */
-/*   Updated: 2024/07/03 16:58:06 by misere           ###   ########.fr       */
+/*   Updated: 2024/07/04 14:18:37 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 
 int	processmap(int fd, t_data *gdata)
 {
-	srand(time(NULL));
 	initdata(gdata);
 	gdata->fd = fd;
 	if (makemap(fd, gdata))
@@ -61,7 +60,7 @@ int	makemap(int fd, t_data *gdata)
 	tmpmap = NULL;
 	buff = ft_get_next_line(fd);
 	if (!buff)
-		return (1);
+		return (ft_putstr_fd("Error\nmap empty\n", 2), 1);
 	if ((ft_strlen(buff) * 64) > 1920)
 		return (free(buff), ft_putstr_fd("Error\nmap too large\n", 2), 1);
 	while (buff)

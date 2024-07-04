@@ -6,7 +6,7 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/03 16:05:25 by misere            #+#    #+#             */
-/*   Updated: 2024/07/03 16:57:50 by misere           ###   ########.fr       */
+/*   Updated: 2024/07/04 14:19:13 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ int	checkmapchar(char **map)
 		{
 			if (map[y][x] != '1' && map[y][x] != '0'
 				&& map[y][x] != 'P' && map[y][x] != 'E'
-				&& map[y][x] != 'C' && map[y][x] != 'D')
+				&& map[y][x] != 'C')
 				return (1);
 			x++;
 		}
@@ -61,18 +61,18 @@ int	checkmapformat(char **map)
 		tmplen = ft_strlen(map[i]);
 		if (i > 0)
 			if (tmplen != ft_strlen(map[i - 1]))
-				return (ft_putstr_fd("Error\nmap lines not same length\n", 2), 1);
+				return (ft_putstr_fd("Error\ninvalid map width\n", 2), 1);
 		if (i == 0 || !map[i + 1])
 		{
 			while (map[i][j])
 			{
 				if (map[i][j] != '1')
-					return (ft_putstr_fd("Error\nborder is invalid\n", 2), 1);
+					return (ft_putstr_fd("Error\ninvalid map border\n", 2), 1);
 				j++;
 			}
 		}
 		else if (map[i][0] != '1' || map[i][ft_strlen(map[i]) - 1] != '1')
-			return (ft_putstr_fd("Error\nborder is invalid\n", 2), 1);
+			return (ft_putstr_fd("Error\ninvalid map border\n", 2), 1);
 	}
 	return (0);
 }
