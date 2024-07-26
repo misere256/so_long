@@ -6,7 +6,7 @@
 /*   By: misere                                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/03 16:05:25 by misere            #+#    #+#             */
-/*   Updated: 2024/07/04 14:19:13 by misere           ###   ########.fr       */
+/*   Updated: 2024/07/26 10:47:11 by misere           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,9 @@ int	checkmapsize(char **map)
 	size_t	i;
 
 	tmpmap = map;
-	i = 1;
+	i = 0;
+	if ((ft_strlen(tmpmap[i]) * 64) > 1920)
+		return (ft_putstr_fd("Error\nmap too large\n", 2), 1);
 	while (tmpmap[i])
 		i++;
 	if ((i * 64) > 1080)
